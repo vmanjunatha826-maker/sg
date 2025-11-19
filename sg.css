@@ -24,7 +24,7 @@ form label {
 input {
     width: 100%;
     padding: 10px;
-    margin-top: 5px;
+    margin-top: 8px;
     border: 1px solid #913131;
     border-radius: 5px;
 }
@@ -34,7 +34,7 @@ button {
     padding: 10px;
     margin-top: 20px;
     background: #9c6e6e;
-    color: #692929;
+    color: #340e0e;
     border: none;
     font-size: 16px;
     border-radius: 5px;
