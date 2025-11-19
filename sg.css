@@ -15,11 +15,6 @@ body {
     box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
 }
 
-h2 {
-    text-align: center;
-    margin-bottom: 20px;
-}
-
 form label {
     display: block;
     margin-top: 10px;
@@ -30,7 +25,7 @@ input {
     width: 100%;
     padding: 10px;
     margin-top: 5px;
-    border: 1px solid #ccc;
+    border: 1px solid #913131;
     border-radius: 5px;
 }
 
